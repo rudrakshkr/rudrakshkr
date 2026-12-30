@@ -1,154 +1,61 @@
-<h1 align="center">Hey, I'm Rudraksh Kumar 👋</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Full-Stack Software Engineer</strong><br/>
-  Himachal Pradesh, India 🇮🇳
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:7C3AED&height=200&section=header&text=Rudraksh%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20Software%20Engineer&descSize=18&descAlignY=56&animation=fadeIn"/>
 
-<p align="center">
-  <a href="https://rudraksh-portfolio-sage.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/rudraksh-kumar2908/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:rudrakshkumar2908@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://rudraksh-portfolio-sage.vercel.app/rudraksh-resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="Resume"/>
-  </a>
-</p>
+<a href="https://rudraksh-portfolio-sage.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/rudraksh-kumar2908/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:rudrakshkumar2908@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://rudraksh-portfolio-sage.vercel.app/rudraksh-resume.pdf">
+  <img src="https://img.shields.io/badge/Resume-161B22?style=for-the-badge&logo=readme&logoColor=white"/>
+</a>
 
-## About Me
+</div>
 
-I'm a Computer Science undergraduate who enjoys building software from the database schema to the smallest interaction on the frontend.
+<br/>
 
-Most of my work revolves around **TypeScript, React, Node.js and PostgreSQL**. I've built everything from a real-time messaging platform to an e-commerce store with integrated payments.
+### 👋 A little about me
 
-I recently built [BrandFlight](https://github.com/rudrakshkr/BrandFlight) solo and won **1st place at Codex 48**, a hackathon that attracted 1,239 teams.
+I'm a full-stack developer and Computer Science undergraduate from the mountains of Himachal Pradesh, India. 🏔️
 
-What keeps me curious is understanding what happens behind the features we use every day. How does a messaging app recover missed messages after reconnecting? What happens when two customers try to buy the last item in stock?
+I enjoy building things for the web, figuring out how systems work under the hood, and occasionally spending way too much time customising my Linux setup.
 
-These are the kinds of questions driving my deep dive into **system design**.
+- 🏆 Won **Codex 48** out of **1,239 teams** with [BrandFlight](https://github.com/rudrakshkr/BrandFlight), built solo.
+- 🌱 Currently diving deeper into **System Design** and **Backend Engineering**.
+- 🧩 Solved **100+ problems on LeetCode** and reached **6 kyu on Codewars**.
+- 💼 Open to **Software Engineering Internships**.
 
-- 🔭 Currently building **CareerScout**, a local-first job discovery and application assistant.
-- 🌱 Exploring system design, distributed systems and backend architecture.
-- 🧠 Practicing data structures and algorithms, with **100+ problems solved on LeetCode**.
-- 🎓 Pursuing a B.Tech in Computer Science and Engineering, graduating in **2028**.
-- 💼 Open to software engineering internship opportunities.
+<br/>
 
-## Featured Projects
+<div align="center">
 
-### 🛫 BrandFlight
+### ⚡ Technologies & Tools
 
-**AI-assisted content auditing and approval platform**
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&theme=dark" alt="Languages and Frontend"/>
 
-🏆 **Winner of Codex 48 — 1st place among 50 finalists from 1,239 teams**
+<br/>
 
-Built a platform that helps marketing teams catch incorrect claims, brand inconsistencies and accessibility issues before publishing content.
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,redis,sqlite,fastapi,vite&theme=dark" alt="Backend and Databases"/>
 
-- Combined rule-based validation with Gemini to review campaign copy.
-- Used pixel-level image analysis to evaluate colour palettes and text contrast.
-- Implemented role-based approval workflows with evidence-backed findings.
-- Built a verifiable Release Passport to track exactly what was approved.
+<br/>
 
-`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Prisma` `Gemini API` `Sharp`
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,jest,vercel,npm&theme=dark" alt="Development Tools"/>
 
-[Live Demo](https://brand-flight.vercel.app) · [Source Code](https://github.com/rudrakshkr/BrandFlight) · [Case Study](https://rudraksh-portfolio-sage.vercel.app/projects/brandflight/)
+<br/><br/>
 
----
+### 📊 GitHub Activity
 
-### 💬 Nexus
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=rudrakshkr&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=c4b5fd&area=true&area_color=7c3aed&hide_border=true&hide_title=true" alt="GitHub contribution graph"/>
 
-**Real-time messaging platform**
+<br/>
 
-Built a messaging application with a focus on responsiveness, reliable message delivery and conversation management.
+<sub>Building, breaking, learning, repeating.</sub>
 
-- Implemented real-time messaging, typing indicators, presence and read receipts.
-- Used optimistic updates and cursor-based pagination to keep conversations responsive.
-- Built group permissions, media sharing and message editing.
-- Integrated AI-powered conversation summaries and task extraction.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:7C3AED&height=100&section=footer"/>
 
-`React` `Node.js` `Express` `Socket.IO` `PostgreSQL` `Prisma` `Gemini API`
-
-[Live Demo](https://nexus-messaging-app.vercel.app) · [Source Code](https://github.com/rudrakshkr/nexus-messaging-app) · [Case Study](https://rudraksh-portfolio-sage.vercel.app/projects/nexus/)
-
----
-
-### 🏔️ PahariKnits
-
-**Full-stack e-commerce platform for Himachali apparel**
-
-Built an online storefront inspired by the traditional apparel of my home state, Himachal Pradesh.
-
-- Integrated Razorpay checkout with server-side payment verification.
-- Implemented inventory management, order tracking, returns and refunds.
-- Built passwordless authentication using email OTPs.
-- Developed an admin dashboard for managing products and orders.
-
-`React` `Node.js` `Express` `PostgreSQL` `Prisma` `Razorpay` `Cloudinary`
-
-[Live Website](https://pahariknits.in) · [Source Code](https://github.com/rudrakshkr/pahari-knits) · [Case Study](https://rudraksh-portfolio-sage.vercel.app/projects/pahariknits/)
-
-## Tech Stack
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark" alt="JavaScript, TypeScript, Python, HTML and CSS"/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="React, Next.js, Tailwind CSS and Vite"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,sqlite,redis,fastapi&theme=dark" alt="Node.js, Express, PostgreSQL, Prisma, SQLite, Redis and FastAPI"/>
-
-**Tools & Environment**
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,jest,vercel,npm&theme=dark" alt="Git, GitHub, Linux, VS Code, Postman, Jest, Vercel and npm"/>
-
-**Other technologies I work with**
-
-`Socket.IO` `WebSockets` `REST APIs` `Drizzle ORM` `JWT` `Gemini API` `Cloudinary` `Razorpay` `Framer Motion`
-
-## Achievements
-
-| Achievement | Result |
-|:---|:---|
-| 🏆 Codex 48 Hackathon | **1st Place** · 1,239 participating teams |
-| 🥇 Inter-University TECH Utsav | **1st Place** · Technical Debugging |
-| 💻 LeetCode | **100+** problems solved |
-| ⚔️ Codewars | **6 kyu** |
-| 🤖 AssemblyAI Voice Agent Hackathon | Built Voxaura, an AI-powered voice negotiation agent |
-| ⚡ WCC Launchpad 30 | Built BidBot during a 30-hour hackathon |
-
-## What I'm Learning
-
-I'm currently spending more time understanding how applications behave as they grow.
-
-- **System Design** — caching, load balancing, message queues and scalability.
-- **Backend Engineering** — database transactions, concurrency and API design.
-- **Real-Time Systems** — message ordering, delivery guarantees and offline synchronisation.
-- **Problem Solving** — graph algorithms, backtracking and dynamic programming.
-
-## Beyond the Code
-
-When I'm away from the keyboard, you'll probably find me watching anime, playing my ukulele or finding another excuse to customise my Linux setup.
-
----
-
-<h3 align="center">Let's connect.</h3>
-
-<p align="center">
-  I'm always happy to talk about software engineering, interesting projects and new opportunities.
-</p>
-
-<p align="center">
-  <a href="https://rudraksh-portfolio-sage.vercel.app/"><strong>Portfolio</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/rudraksh-kumar2908/"><strong>LinkedIn</strong></a>
-  &nbsp; · &nbsp;
-  <a href="mailto:rudrakshkumar2908@gmail.com"><strong>Email</strong></a>
-</p>
+</div>
